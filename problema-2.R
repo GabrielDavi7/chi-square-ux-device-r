@@ -3,6 +3,8 @@
 # Variáveis: Dispositivo (Computador, Smartphone, Tablet) x Experiência (Positiva, Negativa)
 # ==============================================================================
 
+# Rscript problema-2.R
+  # pode ser usado para rodar tbm
 
 tabela_obs <- matrix(
   c(75, 25,
